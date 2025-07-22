@@ -15,6 +15,7 @@ declare function MultipartFetchFunction<T = unknown>(url: string, params: {
     onNext: (result: T[]) => void;
     onError: (error: unknown) => void;
     onComplete : () => void
+    priority?: RequestPriority;
 }): void
 
 
